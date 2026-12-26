@@ -1,0 +1,9 @@
+{
+  "max_checkin_days": 3,
+  "max_critical_age_days": 7,
+  "max_reboot_pending_days": 2,
+  "max_stage_share": 0.5,
+  "max_batch": 5,
+  "window_minutes": 120,
+  "reboot_minutes": 8
+}

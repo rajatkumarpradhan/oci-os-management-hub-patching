@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-26T22:00:00Z",
+  "environment": "prod-linux",
+  "stages": [
+    {"rank": 1, "name": "canary"},
+    {"rank": 2, "name": "wave-1"},
+    {"rank": 3, "name": "wave-2"},
+    {"rank": 4, "name": "retired"}
+  ],
+  "instances": [
+    {"name": "web-01", "group": "web", "stage": "canary", "last_checkin_days": 0.2, "critical_updates": 0, "reboot_pending_days": 0},
+    {"name": "web-02", "group": "web", "stage": "wave-1", "last_checkin_days": 0.4, "critical_updates": 2, "reboot_pending_days": 0},
+    {"name": "web-03", "group": "web", "stage": "wave-1", "last_checkin_days": 1.1, "critical_updates": 2, "reboot_pending_days": 1},
+    {"name": "web-04", "group": "web", "stage": "wave-2", "last_checkin_days": 0.3, "critical_updates": 3, "reboot_pending_days": 0},
+    {"name": "web-05", "group": "web", "stage": "wave-2", "last_checkin_days": 12.5, "critical_updates": 3, "reboot_pending_days": 4},
+    {"name": "app-01", "group": "app", "stage": "wave-1", "last_checkin_days": 0.5, "critical_updates": 0, "reboot_pending_days": 0},
+    {"name": "app-02", "group": "app", "stage": "wave-1", "last_checkin_days": 2.0, "critical_updates": 1, "reboot_pending_days": 0},
+    {"name": "app-03", "group": "app", "stage": "wave-2", "last_checkin_days": 9.0, "critical_updates": 1, "reboot_pending_days": 3},
+    {"name": "db-01", "group": "db", "stage": "wave-2", "last_checkin_days": 0.9, "critical_updates": 0, "reboot_pending_days": 0},
+    {"name": "db-02", "group": "db", "stage": "wave-1", "last_checkin_days": 1.4, "critical_updates": 0, "reboot_pending_days": 0},
+    {"name": "batch-01", "group": "batch", "stage": "canary", "last_checkin_days": 0.6, "critical_updates": 0, "reboot_pending_days": 0}
+  ]
+}
